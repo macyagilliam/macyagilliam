@@ -12,6 +12,7 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
       <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      {% unless page.wip %}
       <nav aria-label="Main navigation">
         <ul>
           <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>home</a></li>
@@ -20,6 +21,7 @@
           <li><a href="{{ '/work-with-me/' | relative_url }}"{% if page.url == '/work-with-me/' %} aria-current="page"{% endif %}>work with me</a></li>
         </ul>
       </nav>
+      {% endunless %}
     </header>
 
     <main id="main-content" tabindex="-1">
@@ -27,6 +29,7 @@
       {{ content }}
     </main>
 
+    {% unless page.wip %}
     <footer class="site-footer">
       <h2>Find me online</h2>
       {% assign social_links = site.data.socials | where_exp: "social", "social.url != nil" | where_exp: "social", "social.url != ''" %}
@@ -41,5 +44,6 @@
       {% endif %}
       <small>{{ site.title | escape }}</small>
     </footer>
+    {% endunless %}
   </body>
 </html>

@@ -1,6 +1,7 @@
 ---
 title: "fun facts :)"
 permalink: /fun-facts/
+published: false
 ---
 
 ## A little more about me

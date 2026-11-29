@@ -1,7 +1,7 @@
 title: Macy Gilliam
 description: The personal website of Macy Gilliam.
-url: "https://macyagilliam.github.io"
-baseurl: "/macyagilliam"
+url: "https://macyagilliam.com"
+baseurl: ""
 
 markdown: kramdown
 theme: null

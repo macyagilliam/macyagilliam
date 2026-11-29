@@ -4,7 +4,7 @@ title: Macy Gilliam
 
 I make video content for myself and Morning Brew, primarily on YouTube these days. I like to go see and try things for myself, because it helps me tell the story better, and just because it’s more fun that way.
 
-{% include image.html src="/assets/images/placeholder.svg" alt="Placeholder image with the words ‘Your image here’." width=1600 height=1000 caption="Photo placeholder — replace with a web-sized image." %}
+{% include image.html src="/assets/images/sweater-on-fence.jpg" alt="A pink and cream striped hand-knit sweater hanging on a wire fence, with sheep grazing in a wooded field behind it." width=1600 height=900 caption="More coming soon. For now, enjoy my sweater." %}
 
 My Morning Brew content centers human interest stories in the world of business. My personal content is similar in the hands-on style, but just doesn’t always have the tie back to business.
 

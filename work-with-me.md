@@ -1,7 +1,6 @@
 ---
 title: work with me
 permalink: /work-with-me/
-published: false
 ---
 
 ## video sponsorships

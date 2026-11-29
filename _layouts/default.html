@@ -10,9 +10,9 @@
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
+    {% unless page.wip %}
     <header class="site-header">
       <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-      {% unless page.wip %}
       <nav aria-label="Main navigation">
         <ul>
           <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>home</a></li>
@@ -21,11 +21,11 @@
           <li><a href="{{ '/work-with-me/' | relative_url }}"{% if page.url == '/work-with-me/' %} aria-current="page"{% endif %}>work with me</a></li>
         </ul>
       </nav>
-      {% endunless %}
     </header>
+    {% endunless %}
 
     <main id="main-content" tabindex="-1">
-      <h1>{{ page.title | escape }}</h1>
+      {% unless page.wip %}<h1>{{ page.title | escape }}</h1>{% endunless %}
       {{ content }}
     </main>
 

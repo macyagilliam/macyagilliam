@@ -115,6 +115,10 @@ main {
   padding-block: clamp(2rem, 6vw, 4rem);
 }
 
+main.wip-main {
+  width: min(100% - 2.5rem, 88rem);
+}
+
 h1,
 h2,
 h3 {

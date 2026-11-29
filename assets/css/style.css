@@ -119,6 +119,10 @@ main.wip-main {
   width: min(100% - 2.5rem, 88rem);
 }
 
+main.wip-main .image img {
+  border-radius: 0;
+}
+
 h1,
 h2,
 h3 {
